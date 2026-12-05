@@ -56,6 +56,12 @@ export const cv = {
     { label: 'APIs & Practices', value: 'REST, WebSockets, JWT auth, i18next (RTL/LTR), Agile/Scrum, code review, CI/CD' },
   ],
   projects: [
+    {
+      name: 'Rusty, interview prep platform',
+      link: 'https://rusty-prep.pages.dev',
+      stack: 'Next.js 16, React 19, TypeScript, Web Workers, Pyodide',
+      text: 'Self-built practice platform for frontend, backend and AI engineering interviews: 2,000+ coding problems across three curricula, each with a lesson, a quiz and an in-browser editor whose tests run in a sandboxed Web Worker (JavaScript, TypeScript, and Python through WebAssembly). Adds spaced-repetition review, mock interviews and pattern drills, and ships as a fully static site with no backend.',
+    },
     { name: 'D-Wash (client)', stack: 'React, TypeScript, Tailwind CSS, i18next', text: 'Bilingual car wash platform with customer, admin and provider portals: booking, payments, discount codes, real-time chat and map location picking. Rated 5.0 by the client.' },
     { name: 'Mehna (client)', stack: 'React, React Native, TypeScript, React Query, WebSockets', text: 'Services marketplace with customer web app, provider portal, admin dashboard and React Native mobile app: bookings, real-time chat and maps, in Arabic and English.' },
     { name: 'Lamo2a5za Seafood', stack: 'Next.js, TypeScript, Tailwind CSS', text: 'Arabic-first landing page for a Cairo seafood brand with menu, reviews, branches and one-tap delivery ordering.' },

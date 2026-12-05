@@ -94,6 +94,14 @@ export function CvPage({ printable = false }: { printable?: boolean }) {
         {cv.projects.map((p) => (
           <li key={p.name} className="break-inside-avoid">
             <span className="font-semibold text-neutral-950">{p.name}</span>
+            {'link' in p && p.link && (
+              <>
+                {' · '}
+                <a href={p.link} target="_blank" rel="noreferrer" className="text-neutral-600 underline decoration-neutral-300 underline-offset-2 hover:text-neutral-950">
+                  {p.link.replace('https://', '')}
+                </a>
+              </>
+            )}
             <span className="text-neutral-500"> | {p.stack}</span>
             <br />
             {p.text}
