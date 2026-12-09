@@ -87,6 +87,23 @@ export const content = {
     },
     projects: [
       {
+        id: 'rusty',
+        title: 'Rusty, Interview Prep Platform',
+        meta: 'Personal product · 2026 · Designed and built solo',
+        summary:
+          'A practice platform for frontend, backend and AI engineering interviews: every topic has a lesson tied to real work, a quiz, and coding problems you solve in an in-browser editor until the tests go green.',
+        highlights: [
+          '2,000+ coding problems across three curricula: Frontend (152 topics), Backend in Node.js or Python (106) and AI in Python (53)',
+          'Tests run in a sandboxed Web Worker: JavaScript, TypeScript, and Python through WebAssembly (Pyodide)',
+          'Spaced-repetition review, a daily plan, mock interviews, pattern drills and a crash course',
+          'Fully static on Cloudflare Pages: no backend, no accounts, progress saved in the browser with backup and restore',
+        ],
+        stack: ['Next.js 16', 'React 19', 'TypeScript', 'Web Workers', 'Pyodide', 'Cloudflare Pages'],
+        image: '/projects/rusty.webp',
+        mobile: '/projects/rusty-m.webp',
+        live: 'https://rusty-prep.pages.dev/',
+      },
+      {
         id: 'lucidya',
         title: 'AI Agent Configuration Platform',
         meta: 'Lucidya · 2026 · Frontend Engineer',
@@ -320,6 +337,23 @@ export const content = {
       private: 'منتج داخلي',
     },
     projects: [
+      {
+        id: 'rusty',
+        title: 'Rusty، منصة التحضير للمقابلات',
+        meta: 'منتج شخصي · 2026 · تصميم وتطوير بالكامل',
+        summary:
+          'منصة تدريب لمقابلات هندسة الواجهات والباك إند والذكاء الاصطناعي: كل موضوع فيه شرح مرتبط بالشغل الحقيقي، واختبار قصير، ومسائل برمجية تحلها في محرر داخل المتصفح حتى تنجح الاختبارات.',
+        highlights: [
+          'أكثر من 2,000 مسألة برمجية في ثلاثة مناهج: الواجهات (152 موضوعًا)، الباك إند بـ Node.js أو Python (106) والذكاء الاصطناعي بـ Python (53)',
+          'الاختبارات تعمل داخل Web Worker معزول: JavaScript و TypeScript و Python عبر WebAssembly (Pyodide)',
+          'مراجعة بالتكرار المتباعد، خطة يومية، مقابلات تجريبية، تدريبات على الأنماط ودورة مكثفة',
+          'موقع ثابت بالكامل على Cloudflare Pages: بدون باك إند ولا حسابات، والتقدم محفوظ في المتصفح مع نسخ احتياطي واسترجاع',
+        ],
+        stack: ['Next.js 16', 'React 19', 'TypeScript', 'Web Workers', 'Pyodide', 'Cloudflare Pages'],
+        image: '/projects/rusty.webp',
+        mobile: '/projects/rusty-m.webp',
+        live: 'https://rusty-prep.pages.dev/',
+      },
       {
         id: 'lucidya',
         title: 'منصة إعداد وكلاء الذكاء الاصطناعي',
