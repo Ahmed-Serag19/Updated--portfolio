@@ -58,7 +58,7 @@ export const cv = {
   projects: [
     {
       name: 'Rusty, interview prep platform',
-      link: 'https://rusty-prep.pages.dev',
+      link: 'https://rustyreps.com',
       stack: 'Next.js 16, React 19, TypeScript, Web Workers, Pyodide',
       text: 'Self-built practice platform for frontend, backend and AI engineering interviews: 2,000+ coding problems across three curricula, each with a lesson, a quiz and an in-browser editor whose tests run in a sandboxed Web Worker (JavaScript, TypeScript, and Python through WebAssembly). Adds spaced-repetition review, mock interviews and pattern drills, and ships as a fully static site with no backend.',
     },

@@ -101,7 +101,7 @@ export const content = {
         stack: ['Next.js 16', 'React 19', 'TypeScript', 'Web Workers', 'Pyodide', 'Cloudflare Pages'],
         image: '/projects/rusty.webp',
         mobile: '/projects/rusty-m.webp',
-        live: 'https://rusty-prep.pages.dev/',
+        live: 'https://rustyreps.com/',
       },
       {
         id: 'lucidya',
@@ -352,7 +352,7 @@ export const content = {
         stack: ['Next.js 16', 'React 19', 'TypeScript', 'Web Workers', 'Pyodide', 'Cloudflare Pages'],
         image: '/projects/rusty.webp',
         mobile: '/projects/rusty-m.webp',
-        live: 'https://rusty-prep.pages.dev/',
+        live: 'https://rustyreps.com/',
       },
       {
         id: 'lucidya',
